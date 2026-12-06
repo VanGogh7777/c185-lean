@@ -21,7 +21,7 @@ jobs:
           source_archive="$RUNNER_TEMP/validated-source.tar.gz"
           git show "$GITHUB_SHA:validated-source.tar.gz" > "$source_archive"
           printf '%s  %s\n' '59256d280fb7957b4fd3c4bfc81f30bf904be0d7fec960d980c8cdff0d350429' "$source_archive" | sha256sum --check
-          tar -xzf "$source_archive"
+          tar --exclude=.github/workflows/palomar-release-preflight.yml -xzf "$source_archive"
           git add --all
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish validated C185 proof source and manuscript'
           git push origin HEAD:refs/heads/main
