@@ -1,0 +1,26 @@
+name = "c185_b146_headline"
+version = "0.1.0"
+defaultTargets = ["Solution"]
+requiresModuleSystem = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "C185B146Proof"
+roots = ["C185Interface.Ternary", "C185Poisson.Block", "C185Poisson.Limit", "C185Poisson.Distance", "C185Collar.Coupling", "C185Refill.Countable", "C185Refill.Product", "C185Refill.Redraw", "C185Square.Packing", "C185Square.Sampling", "C185Physical.Tail", "C185Physical.Slices", "C185Square.Alternating", "C185Poisson.Trials", "C185Poisson.Shuffle", "C185Fine.Tensor", "C185Fine.Orders", "C185Fine.Fill", "C185Fine.Reconstruction", "C185Fine.Channels", "C185Fine.Experiment", "C185Square.Field", "C185Square.Marks", "C185Collar.SmallSites", "C185Grade.Rank", "C185Grade.Scaling", "C185Grade.Cylinder", "C185Grade.Error", "C185Grade.Matching", "C185Grade.Signs", "C185Grade.Runs", "C185Screen.Replica", "C185Screen.Splice", "C185Screen.Barrier", "C185Screen.Window", "C185Screen.Geometry", "C185Screen.Reverse", "C185Screen.Exchange", "C185Screen.Screening", "C185Screen.Reference", "C185Screen.Physical", "C185End.Geometry", "C185End.Reverse", "C185End.Physical", "C185Collar.Stencil", "C185Collar.Translates", "C185Square.Exposure", "C185Square.Histogram", "C185Physical.Peak", "C185Physical.Words", "C185Physical.Observable", "C185Poisson.Testing", "C185Square.Testing", "C185Screen.Square", "C185Screen.Information", "C185Multi.Alphabet", "C185Multi.History", "C185Multi.Transport", "C185Multi.Step", "C185Multi.Stationary", "C185Multi.Cascade", "C185Multi.Lattice", "C185Multi.Limit", "C185End.Square", "C185End.Marginal", "C185Grade.Path", "C185General.Words", "C185General.Inventory", "C185General.Physical", "C185General.RunJet", "C185General.Cells", "C185General.Collision", "C185General.LeadingCell", "C185End.Information", "C185End.Mirror", "C185Mix.Mask", "C185Mix.Ends", "C185Mix.Reflection", "C185Mix.Interior", "C185Mix.Cascade", "C185Mix.Seams", "C185Mix.Blocks", "C185Mix.Periodic", "C185Grade.Rails", "C185Mix.Stubs", "C185Mix.Replacement", "C185Grade.Fibers", "C185Grade.Terminals", "C185Complete.Interval", "C185Complete.Chart", "C185Complete.Inventory", "C185Complete.Coordinates", "C185Complete.Sampling", "C185Complete.Decode", "C185Complete.Reverse", "C185Complete.Limit", "C185Complete.Exposure", "C185Complete.Poisson", "C185Complete.Information", "C185General.Buckets", "C185Changed.Run", "C185Changed.Span", "C185Changed.Cell", "C185Changed.Bound", "C185Changed.Boundary", "C185General.Experiment", "C185Refill.Measured", "C185Interior.Uniform", "C185Scan.Geometry", "C185Scan.Boundary", "C185Scan.Words", "C185Scan.Readout", "C185Scan.GridLaw", "C185Scan.LocalLaw", "C185Scan.Screen", "C185Scan.FiniteBound", "C185Scan.Orders", "C185Scan.Critical", "C185Scan.Bank", "C185Native.NativeCell", "C185Interior.Collar", "C185Interior.Dictionary", "C185Interior.Pooling", "C185CutScan.Chart", "C185CutScan.Overlap", "C185CutScan.Critical", "C185CutScan.Law", "C185CutScan.Readout", "C185CutScan.Forward", "C185Reverse.Rows", "C185Reverse.Marked", "C185Reverse.Physical", "C185Reverse.Experiment", "C185Headline.Sequence"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "Audit"
+roots = ["Audit"]

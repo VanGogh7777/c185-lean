@@ -1,0 +1,5 @@
+Copyright 2026 Mark Gladden
+
+Apache-2.0 applies to the AbPh-owned Lean source and included C185 Pass B2 manuscript.
+Lean and Mathlib are separately obtained dependencies under their own licenses.
+The mathematical sources and contributors are credited in formalization.yaml.

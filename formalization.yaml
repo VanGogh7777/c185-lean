@@ -1,0 +1,88 @@
+version: v0.4
+project:
+  name: Fixed-pair whole-square experiment for complete turn surveys
+  description: For two fixed atomless bounded height laws with exact linear lower tails and matched
+    oriented coefficients through cost three, a single complete indexed ternary survey converges in
+    both experimental directions to a finite-alphabet product-Poisson experiment. One common reverse
+    kernel sequence recovers both entire field laws from the Poisson observation or the actual collar
+    counts. Full-field binary total variation converges to that of the two Poisson laws. Zero exposure
+    or zero rates are allowed.
+  authors: &id001
+  - name: Mark Gladden
+  license: Apache-2.0
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+classification:
+  keywords:
+  - Le Cam equivalence
+  - Poisson approximation
+  - finite survey
+  - total variation
+  arxiv:
+  - math.ST
+  - math.PR
+  msc2020:
+  - 62B15
+  - 60G55
+  - 60C05
+sources:
+- title: Poisson experiments for complete turn surveys on random squares
+  authors: *id001
+  type: paper
+  location: C185 Pass B2, paper/C185_PassB2.pdf, §3 Theorem 1, Eqs. (12)–(15), pp. 3–4. PDF SHA-256 23d650fe6c586f01e2302d6540eed20e85df9368e4c47e4e108890a2cb9f4844.
+  relationship: formalizes
+  note: The manuscript states the two forward and reverse experiment limits and the fixed-pair whole-square
+    total-variation limit. Equations (13) and (14) use one common reverse sequence.
+- title: 'Two moments suffice for Poisson approximations: The Chen–Stein method'
+  authors:
+  - name: Richard Arratia
+  - name: Larry Goldstein
+  - name: Louis Gordon
+  type: paper
+  id: https://doi.org/10.1214/aop/1176991491
+  relationship: background
+  note: Reference [2] provides count and occurrence-indicator-process total-variation bounds for local-dependence
+    Poisson approximation.
+- title: An approximation theorem for the Poisson binomial distribution
+  authors:
+  - name: Lucien Le Cam
+  type: paper
+  id: https://msp.org/pjm/1960/10-4/pjm-v10-n4-p11-p.pdf
+  relationship: background
+  note: Reference [14] supplies classical Poisson-binomial approximation background for rare-event counts.
+status:
+  scope: Whole-indexed-square fixed-pair experiment, as in sections 2 and 3 of Pass B2, for two fixed material laws and a common reverse kernel.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: C185HeadlineReview.fixed_pair_whole_square
+    file: Solution.lean
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT-6.2 Astra (Ultra)
+    framework: Codex
+    tool_setup: Lean 4.36.0, exact pinned Mathlib, separate Challenge/Solution/audit.
+  notes: Research directed and manuscript authored by Mark Gladden; substantial AI proof development
+    and venue adaptation.
+fidelity:
+  divergences: Real mass functions and stochastic row matrices on the exact finite output and countable
+    input encode the displayed countable probability laws and kernels. No mathematical scope added.
+review:
+  status: Statement fidelity and both local Comparator layouts reviewed
+  notes: Stock and canonical-layout Lean and NanoDa accepted the bound compiler inputs.
+alignment:
+  namespace: C185HeadlineReview
+  statements:
+  - source: C185 §3 Theorem 1 (12)–(15) and the model of §2
+    lean: C185HeadlineReview.fixed_pair_whole_square
+    module: Solution
+    status: proved
+acknowledgements: Lean and Mathlib maintainers and contributors.
